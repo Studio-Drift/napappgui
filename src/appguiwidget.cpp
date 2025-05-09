@@ -40,7 +40,7 @@ namespace nap
     void AppGUIWindow::draw(double deltaTime)
     {
         ImGui::PushID(mID.c_str());
-        if(ImGui::Begin(mName.c_str()))
+        if(ImGui::Begin(mName.c_str(), nullptr, static_cast<ImGuiWindowFlags_>(mWindowFlags)))
         {
             drawContent(deltaTime);
         }

@@ -40,7 +40,12 @@ namespace nap
         std::string mName;
     protected:
         virtual void drawContent(double deltaTime) = 0;
-    };
+
+		void setWindowFlags(uint flags) { mWindowFlags = flags; }
+
+	private:
+		uint mWindowFlags = 0;
+	};
 
     class NAPAPI AppGUIWindowGroup : public AppGUIMenuItem
     {
